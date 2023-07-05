@@ -1,0 +1,1 @@
+This was a project to work on my skills using HTML and CSS. This was my first large test at using CSS grid and flex-box 
